@@ -1,0 +1,159 @@
+body {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0px;
+    background-color: #400f5c;
+}
+ 
+h1, h2, h3, h4, h5, h6 {
+    margin: 0px;
+}
+ 
+header, footer{
+    background-color: #D2DFF9;
+    color: #1E293B;
+    margin: 0px;
+    padding: 0px 50px;
+}
+
+.navigation {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+.navigation img {
+    width: 93px;
+    height: 93px;
+    padding: 20px 0px;
+}
+
+.navigation nav {
+    display: flex;
+    flex-wrap: row nowrap;
+    gap: 23px;
+}
+
+.navigation nav a {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.navigation button {
+    background-color: #A9F6DE;
+    border: 0px;
+    border-radius: 6px;
+    width: 207px;
+    height: 48px;
+    text-align: center;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.navigation button:hover {
+    background-color: #99EED6;
+}
+
+.navigation button:active {
+    background-color: #70B39E;
+}
+
+.banner {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-content: space-around;
+}
+ 
+.banner .photo {
+    display: block;
+    margin: 20px 0px 20px 20px;
+    height: 500px;
+    width: 433px;
+}
+ 
+.banner .profession {
+    display: flex;  
+    align-items: center;  
+    align-content: space-between;
+    font-size: 32px;
+}
+ 
+.banner .name {
+    font-size: 64px;
+    font-weight: 700;
+    margin: 0px;
+    margin-bottom: 32px;
+}
+ 
+.banner .notation {
+    max-width: 773px;
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 0px;
+}
+ 
+.banner .left {
+    display: flex;
+    flex-direction: column;
+}
+ 
+.banner .buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+ 
+.banner .cooperation {
+    border: 0px;
+    border-radius: 6px;
+    width: 320px;
+    height: 68px;
+    font-size: 24px;
+    color: #F4F6F9;
+    background-color: #60178A;
+    cursor: pointer;
+}
+
+.banner .cooperation:hover {
+    background-color: #4a126b;
+}
+
+.banner .cooperation:active {
+    background-color: #340c4b;
+}
+ 
+.banner .keys {
+    border: 0px;
+    border-radius: 6px;
+    width: 320px;
+    height: 68px;
+    font-size: 24px;
+    color: #1E293B;
+    background-color: #8956E0;
+    cursor: pointer;
+}
+
+.banner .keys:hover {
+    background-color: #764ac1;
+}
+
+.banner .keys:active {
+    background-color: #57319a;
+}
+
+main h1{
+    font-size: 96px;
+    margin-top: 20px;
+    color: #F4F6F9;
+    text-align: center;
+}
+
+@media (max-width: 1200px) {
+    .banner {
+        flex-direction: column;
+        align-items: center;
+    }
+}

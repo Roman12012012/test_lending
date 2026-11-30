@@ -1,0 +1,643 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+ 
+html {
+    overflow-x: hidden;
+}
+ 
+body {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0px;
+    overflow-x: hidden;
+}
+ 
+h1, h2, h3, h4, h5, h6 {
+    margin: 0px;
+}
+ 
+header, footer{
+    background-color: #D2DFF9;
+    color: #1E293B;
+    margin: 0px;
+    padding: 0px 50px;
+}
+ 
+a:hover {
+    color: #38145f;
+}
+ 
+a:active {
+    color: #db04fc;
+}
+ 
+.navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+.navigation img {
+    padding: 20px 0px;
+}
+ 
+.navigation nav {
+    display: flex;
+    flex-wrap: row nowrap;
+    gap: 23px;
+}
+ 
+.navigation a {
+    font-size: 24px;
+    font-weight: 400;
+}
+ 
+.navigation .btns {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+ 
+.navigation .connect{
+    background-color: #A9F6DE;
+    border: 0px;
+    border-radius: 6px;
+    width: 207px;
+    height: 48px;
+    text-align: center;
+    font-size: 24px;
+    cursor: pointer;
+}
+ 
+.navigation .connect:hover {
+    background-color: #99EED6;
+}
+ 
+.navigation .connect:active {
+    background-color: #70B39E;
+}
+ 
+.navigation .menu{      
+    width: 40px;
+    height: 60px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    overflow: hidden;
+}
+ 
+.navigation .menu img{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+ 
+.banner {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-content: space-around;
+}
+ 
+.banner .photo {
+    display: block;
+    margin: 20px 0px 20px 20px;
+    height: 500px;
+    width: 433px;
+}
+ 
+.banner .profession {
+    display: flex;  
+    align-items: center;  
+    align-content: space-between;
+    font-size: 32px;
+}
+ 
+.banner .name {
+    font-size: 64px;
+    font-weight: 700;
+    margin: 0px;
+    margin-bottom: 32px;
+}
+ 
+.banner .notation {
+    max-width: 773px;
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 0px;
+}
+ 
+.banner .left {
+    display: flex;
+    flex-direction: column;
+}
+ 
+.banner .buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+ 
+.banner .cooperation {
+    border: 0px;
+    border-radius: 6px;
+    width: 320px;
+    height: 68px;
+    font-size: 24px;
+    color: #F4F6F9;
+    background-color: #60178A;
+    cursor: pointer;
+}
+ 
+.banner .cooperation:hover {
+    background-color: #4a126b;
+}
+ 
+.banner .cooperation:active {
+    background-color: #340c4b;
+}
+ 
+.banner .keys {
+    border: 0px;
+    border-radius: 6px;
+    width: 320px;
+    height: 68px;
+    font-size: 24px;
+    color: #1E293B;
+    background-color: #8956E0;
+    cursor: pointer;
+}
+ 
+.banner .keys:hover {
+    background-color: #764ac1;
+}
+ 
+.banner .keys:active {
+    background-color: #57319a;
+}
+ 
+main {
+    background-color: #2A395E;
+}
+.sections {
+    color: #F4F6F9;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 100px;
+    margin: auto 50px;
+}
+ 
+.sections .organizations {
+    margin-top: 20px;
+}
+ 
+.sections .organizations h2{
+    text-align: center;
+    font-size: 32px;
+    font-weight: 400;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+ 
+.sections .organizations .icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+ 
+.sections .about h1 {
+    text-align: center;
+    font-size: 64px;
+    font-weight: 700;
+}
+ 
+.sections .about h2 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 400;
+}
+ 
+.sections .about p {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 400;
+}
+ 
+.sections .soft_skills h1, .hard_skills h1{
+    text-align: center;
+    font-size: 64px;
+    font-weight: 700;
+}
+ 
+.sections .soft_skills h2, .hard_skills h2{
+    text-align: center;
+    font-size: 32px;
+    font-weight: 400;
+}
+ 
+.sections .soft_skill_cards {
+    margin-top: 50px;
+    text-align: start;
+    display: flex;
+    flex-direction: row;
+    flex-flow: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+ 
+.sections .soft_skill_card {
+    background-color: #D2DFF9;
+    color: #1E293B;
+    border-radius: 6px;
+    width: 320px;
+    height: 300px;
+}
+ 
+.sections .soft_skill_card img{
+    margin: 20px 20px;
+}
+ 
+.sections .soft_skill_card_text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 58px;
+    margin-left: 20px;
+    margin-right: 10px; 
+    gap: 20px;
+}
+ 
+.sections .soft_skill_card_text h3{
+    font-size: 32px;
+    font-weight: 700;
+}
+ 
+.sections .soft_skill_card_text p{
+    margin: 0px;
+    font-size: 24px;
+}   
+ 
+.sections .hard_skills_cards {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 51% 20px 48%;
+}
+ 
+.sections .hard_skills_card {
+    color: #1E293B;
+}
+ 
+.sections .hard_skills_card img{
+    margin-left: 10px;
+}
+ 
+.sections .hard_skills_card h3{
+    font-size: 48px;
+    font-weight: 700;
+    margin-left: 93px;
+}
+ 
+.sections .hard_skills_card p{
+    margin-top: 50px;
+    font-size: 24px;
+    font-weight: 400;
+    margin-left: 93px;
+}
+ 
+.sections .faq {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+ 
+.sections .faq .text h1{
+    font-size: 64px;
+    font-weight: 700;
+}
+ 
+.sections .faq .text p{
+    font-size: 32px;
+    font-weight: 400;
+}
+ 
+.sections .faq .questions{
+    display: flex;
+    flex-direction: column;
+    max-width: 100%; 
+    width: 60%;
+    gap: 20px;
+}
+ 
+.sections .faq .questions div {
+    display: flex;
+    box-sizing: border-box;
+    width: 100%;
+    height: 68px;
+    color: #1E293B;
+    background-color: #D2DFF9;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    border: 0px;
+    border-radius: 6px;
+}
+ 
+.sections .faq .questions div button {
+    background: none;
+    border: 0px;
+    padding: 0px;
+    cursor: pointer;
+}
+ 
+.sections .connect {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+ 
+.sections .connect h1 {
+    font-size: 64px;
+    font-weight: 700;
+}
+ 
+.socials {
+    margin: 50px 0px;
+}
+ 
+.socials #tg {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    width: 40px; 
+    height: 40px;
+    background-image: url("Assets/Icone. Иконка разворачивания (1).png");
+    background-size: contain;
+}
+ 
+.socials #ds {
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+    cursor: pointer;
+    width: 40px; 
+    height: 40px;
+    background-image: url("Assets/Icone. Иконка разворачивания (2).png");
+    background-size: contain;
+}
+ 
+.socials #vk {
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+    cursor: pointer;
+    width: 40px; 
+    height: 40px;
+    background-image: url("Assets/Icone. Иконка разворачивания (3).png");
+    background-size: contain;
+}
+ 
+.socials #mail {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    width: 40px; 
+    height: 40px;
+    background-image: url("Assets/Icone. Иконка разворачивания (4).png");
+    background-size: contain;
+}
+ 
+.socials #phone {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    width: 40px; 
+    height: 40px;
+    background-image: url("Assets/Icone. Иконка разворачивания (5).png");
+    background-size: contain;
+}
+ 
+.socials button {
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+ 
+.sections .connect .connections .social_notation {
+    font-size: 24px;
+    font-weight: 400;
+}
+ 
+.sections .connect .form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 80px;
+}
+ 
+.sections .connect .form .fill {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    width: 100%;
+    gap: 20px;
+}
+ 
+.sections .connect .form .fill div{
+    background-color: #D2DFF9;
+    width: 100%;
+    height: 68px;
+    border: 0px;
+    border-radius: 6px;
+    padding: 0px 20px;
+}
+ 
+.sections .connect .form .fill div input {
+    background: none;
+    border: 0px;
+    outline: none;
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+}
+ 
+.sections .connect .form .fill div input::placeholder {
+    font-size: 24px;
+}
+ 
+.sections .connect .form .fill div input, textarea {
+    font-size: 24px;
+}
+ 
+.sections .connect .form button {
+    background-color: #D2DFF9;
+    text-align: center;
+    color: #1E293B;
+    border: 0px;
+    border-radius: 6px;
+    height: 68px;
+    width: 320px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+ 
+.sections .connect .form button:hover {
+    background-color: #c0cfeb;
+}
+ 
+.sections .connect .form button:active {
+    background-color: #a9b7cf;
+}
+ 
+footer {
+    display: flex;
+    flex-flow: row;
+    padding-top: 20px;
+    justify-content: space-between;
+    gap: auto;
+}
+ 
+footer .others{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 166px;
+}
+ 
+footer .others div{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+ 
+footer .others div h6{
+    font-size: 36px;
+    font-weight: 700;
+}
+ 
+footer .others div a{
+    font-size: 24px;
+    font-weight: 400;
+    cursor: pointer;
+}
+ 
+@media (max-width: 989px) {
+    .navigation a{
+        display: none;   
+    }
+}
+
+@media (max-width: 768px) {
+    header, footer {
+        padding: 0 20px;
+    }
+    .navigation {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .navigation nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .banner .photo {
+        margin: 20px 0;
+        max-width: 100%;
+        height: auto;
+    }
+    .banner .buttons {
+        flex-wrap: wrap;
+    }
+    .about {
+        text-align: center;
+    }
+    img {
+        max-width: 100%;
+    }
+    .sections .organizations .icons {
+        gap: 15px;
+    }
+    .sections .hard_skills_cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .sections .hard_skills_card h3, .sections .hard_skills_card p {
+        margin-left: 0;
+    }
+    .sections .faq {
+        flex-direction: column;
+        gap: 24px;
+    }
+ 
+    .sections .faq .questions {
+        width: 100%;
+    }
+    .sections .faq .questions div {
+        height: auto;
+        min-height: 68px;
+        padding: 12px 16px;
+        gap: 12px;
+    }
+    .sections .connect {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .sections .connect .form {
+        width: 100%;
+    }   
+    .sections .connect .form .fill {
+        width: 100%;
+    }
+}
+ 
+@media (max-width: 425px) {
+    footer .others {
+        flex-direction: column; 
+    }
+    header, footer {
+        padding: 0 12px;
+    }
+    .sections {
+        margin: 0 12px;
+        gap: 40px;
+    }
+    .navigation a {
+        font-size: 18px;
+    }
+    .banner .profession {
+        font-size: 20px;
+    }
+    .banner .name, .sections .about h1, .sections .soft_skills h1, .hard_skills h1, 
+    .sections .faq .text h1, .sections .connect h1 {
+        font-size: 32px;
+    }
+    .sections .hard_skills_card h3 {
+        font-size: 26px;
+    }
+    .banner .cooperation, .banner .keys, .sections .soft_skill_card {
+        width: 100%;
+        height: auto;
+        min-height: 56px;
+    }
+    .sections .soft_skill_card {
+        padding-bottom: 20px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .banner {
+        flex-direction: column;
+        align-items: center;
+    }
+}
